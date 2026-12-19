@@ -175,6 +175,8 @@
   2026-10-31 01:03(KST) 연동 작업(`trig_01EHDBwZVMcz3KMKzYWrDVf7`)·주말 아침(꺼짐)의 스크립트도 새 판으로 바꿔 **다섯 군데 모두 같은 판**이다
   (지시문 글은 그대로, 스크립트만 교체). 원본 사본은 스크래치 `susi_tools.py` — 새 세션은 `get_trigger` 로 받아 온다.
 
+- **2026-12-19 일정 알림 푸시도 끔**(사용자 «이제 필요 없다»): 전날 저녁·평일 아침 enabled=false(지우지 않음). 켜져 있는 수시 예약 작업은 연동(`trig_01EHDBwZVMcz3KMKzYWrDVf7`) 하나 — 결과 카드 페이지가 쓴다.
+
 ## 9-2. 대교협 진학관리 구글 시트 (2026-12-18)
 
 - 시트 「3-1 수시 진학관리 (2027)」 `1WR_q7vMHOV-_n1AvFyafBiIGBMz6BQ4lKBmdj4oTer0` (Google Sheets 커넥터). 탭 `진학관리`, 168줄.
