@@ -218,6 +218,16 @@
     연동 스크립트 규칙상 빈칸은 앱 값을 안 건드린다(그래서 fill_no 를 비우는 일은 못 한다 — 위 규칙과 맞음).
   - 페이지 저장소 `edits/{지원 id}` = {r,f,updated,sent}; 화면 값 = edits 가 있으면 그것, 없으면 BASE.
 - 시험: Playwright 로 `claude.use` 를 가짜 db·mcp 로 바꿔 넘기기·고치기·연동 payload 를 확인했다(390px 가로 넘침 0). 새 판도 같은 식으로.
+- **2026-12-19 2차 세션 진행분**
+  - 시안 미리보기 1판 https://claude.ai/artifact/A4Bp9LBZodisnhRsu2RFdP (slug `49542494-4af6-41ee-bcf0-c755a4464406`, 탭 1~3안, 실제 자료 정적).
+    사용자 평: «기능 3가지 다 좋은데 디자인이 기존과 다르지 않다» — 정한 색·카드 구조를 그대로 쓰고 frontend-design 의
+    계획→점검 단계를 건너뛴 탓. **기능(예비 보드·한 줄 목록·카드 거르기)은 유지, 겉모습만 새로.**
+  - Hallmark 는 이 세션에도 없었다(ListSkills·SearchSkills·ListPlugins 0건). 사용자 결정: **Hallmark 를 연결하고 새 세션에서**
+    Hallmark 안 · frontend-design 안을 **각각** 제안한다(스킬마다 한 시안 이상, 실제 자료 미리보기 아티팩트로).
+  - 사용자 결정: **시안에서는 색도 새로 골라도 된다**(합격·예비·불합격 구분만 분명히). 고른 뒤 실제 페이지에 넣을 때 색은 다시 묻는다.
+  - frontend-design 은 스킬 순서대로: 색 토큰 4~6개·글꼴·배치(ASCII)·원칙 → 흔한 디자인 점검·수정 → 제작 → 스크린샷 한 번.
+  - 자료 뽑기: 관리 API 로 `applications a join profiles p` (grade 3, class 1, year 2027, area≠cand) → `[{no,name,apps:[{id,u,d,t,r,f}]}]`.
+    칸 이름 uni_name·dept_name·admission_name·result·fill_no·area·slot, 학생 번호 `profiles.number_no`. 지금 합격 16·예비 61·불합격 96.
 
 ## 10. 남은 일 · 사용자에게 알린 것
 
